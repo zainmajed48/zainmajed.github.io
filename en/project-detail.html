@@ -273,8 +273,8 @@
             });
 
             const linksContainer = document.getElementById('project-links');
-            if (project.externalLink) linksContainer.innerHTML += `<a href="${project.externalLink}" target="_blank" class="nb-btn flex justify-center w-full px-8 py-4 rounded-xl text-center font-black text-lg block">Visit Live Project</a>`;
-            if (project.githubLink) linksContainer.innerHTML += `<a href="${project.githubLink}" target="_blank" class="nb-btn-ghost flex justify-center w-full px-8 py-4 rounded-xl text-center font-black text-lg block" dir="ltr">GitHub Repository</a>`;
+            if (project.externalLink) linksContainer.innerHTML += `<a href="${project.externalLink}" target="_blank" rel="noopener noreferrer" class="nb-btn flex justify-center w-full px-8 py-4 rounded-xl text-center font-black text-lg block">Visit Live Project</a>`;
+            if (project.githubLink) linksContainer.innerHTML += `<a href="${project.githubLink}" target="_blank" rel="noopener noreferrer" class="nb-btn-ghost flex justify-center w-full px-8 py-4 rounded-xl text-center font-black text-lg block" dir="ltr">GitHub Repository</a>`;
 
             const images = project.gallery?.length ? project.gallery : [project.thumbnail];
             const mainImg = document.getElementById('main-image');
